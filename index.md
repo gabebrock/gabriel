@@ -49,7 +49,6 @@ I hope to pursue graduate studies, namely joint JD/PhD programs, and continue my
 {% include paper.html
     title="Did Floyd Fix It?: The Effect of Structural Reform Litigation on Racial Disparities in New York City's Stop-and-Frisk Program"
     year="2026"
-    external_link="https://github.com/gabebrock/thesis"
     description="Senior Thesis (Highest Honors). Advised by Francesca Arruda de Amaral. Completed a one-hundred-page thesis including in-depth study of policing case law and econometric analysis of racial disparities in dataset of over 1.3 million unique stop records."
 %}
 
@@ -68,7 +67,6 @@ I hope to pursue graduate studies, namely joint JD/PhD programs, and continue my
 {% include paper.html
     title="Majority-Black Congressional Districts and Efficacy of Black Representation: A Text Analysis"
     year="2024"
-    external_link="https://drive.google.com/file/d/1FRGAClmENsQ9tMz6k6RQikp9cUNnROhk/view"
     description="Analyzed vote records and text analysis from Congressional district descriptions to identify majority-Black districts and examined voting records to assess representation efficacy."
 %}
 
@@ -81,22 +79,19 @@ I hope to pursue graduate studies, namely joint JD/PhD programs, and continue my
 {% include paper.html
     title="The Role of Place on Police Shootings"
     year="2024"
-    external_link="https://github.com/gabebrock/police-shootings"
     description="Investigated the relationship between police residence and fatal police shootings using a data science approach. It aims to discern patterns, trends, and potential biases associated with geographical proximity of police officers to the communities they police from 2015 to 2023."
 %}
 
 {% include paper.html
     title="Watching the Watchers: A Crowdsourced Approach to Protecting the Right to Assemble in the Age of Digital Surveillance"
     year="2023"
-    external_link="https://docs.google.com/document/d/1jGEaQVomCSm4CTSbZEWjPBOlzn2gCMaW/edit"
     description="Developed a crowdsourced platform to monitor and document facial recognition NYPD surveillance of peaceful protests."
 %}
 
 {% include paper.html
     title="Can AI Pass for News?: Human Inability to Classify AI Images and Media Misinformation"
     year="2023"
-    external_link="https://drive.google.com/file/d/1OKgEvG1mWZkliathC43K4bFzR0mWXeec/view"
-    description="Conducted an experiment testing the capability of natural language programs (NLPs) to generate images for social media-focused news content. We then measured how well humans classify images in simulated interaction."
+    description="Conducted an experiment testing the capakbility of natural language programs (NLPs) to generate images for social media-focused news content. We then measured how well humans classify images in simulated interaction."
 %}
 
 <hr>
@@ -134,33 +129,39 @@ I hope to pursue graduate studies, namely joint JD/PhD programs, and continue my
 %}
 
 {% include experience.html 
-    organization="Harvard Department of Music / Mindich Program for Engaged Scholarship, Cambridge, MA" 
-    date="January 2024 - May 2026" 
+    organization="Harvard Mindich Program for Engaged Scholarship, Cambridge, MA" 
+    date="Jan 2024 - June 2026" 
     role="Research Assistant and Data Scientist" 
 %}
 
 {% include experience.html 
+    organization="Public Interest Tech Lab, Cambridge, MA" 
+    date="Aug 2024 - Jan 2025" 
+    role="Student Researcher" 
+%}
+
+{% include experience.html 
     organization="Harvard Department of Sociology, Cambridge, MA" 
-    date="June 2024 - August 2024" 
+    date="June 2024 - Aug 2024" 
     role="Research Assistant" 
 %}
 
 {% include experience.html 
     organization="Radcliffe Institute of Advanced Study, Cambridge, MA" 
-    date="September 2023 - December 2023" 
-    role="Radcliffe Research Partner" 
-%}
-
-{% include experience.html 
-    organization="Harvard Graduate School of Education, Cambridge, MA" 
-    date="January 2023 - May 2023" 
-    role="Education Policy Research Assistant" 
+    date="Aug 2023 – May 2024" 
+    role="Researcher, Economic Development and Land Use" 
 %}
 
 {% include experience.html 
     organization="Harvard Department of Government, Cambridge, MA" 
-    date="December 2023 - May 2023" 
+    date="Apr 2023 - Dec 2023" 
     role="Research Assistant" 
+%}
+
+{% include experience.html 
+    organization="Harvard Graduate School of Education, Cambridge, MA" 
+    date="Jan 2023 - May 2023" 
+    role="Research Assistant, Education and Housing Policy" 
 %}
 
 <hr>
@@ -169,27 +170,48 @@ I hope to pursue graduate studies, namely joint JD/PhD programs, and continue my
 
 {% include experience.html 
     organization="Quantum Economic Development Consortium (QED-C) / SRI International, Washington, DC" 
-    date="May 2025 - August 2025" 
+    date="June 2025 - Aug 2025" 
     role="Technology Law and Policy Intern" 
 %}
 
 {% include experience.html 
     organization="Blue Haven Initiative, Cambridge, MA (Remote)" 
-    date="September 2024 - December 2024" 
-    role="Civics Policy Intern" 
+    date="Sep 2024 - Dec 2024" 
+    role="Civics Research Intern" 
 %}
 
 {% include experience.html 
     organization="John F. Kennedy Center for the Performing Arts, Washington, DC" 
-    date="May 2024 - August 2024" 
-    role="Legislative Affairs and Social Impact Intern" 
+    date="June 2024 - Aug 2024" 
+    role="Legislative and Government Affairs (LGA) and Social Impact Intern" 
 %}
 
+<hr>
+
+<h3>Teaching Experience</h3>
+
+{% include experience.html 
+    organization="Harvard Department of African and African-American Studies, Cambridge, MA" 
+    date="Jan 2024 - June 2026" 
+    role="Teaching Assistant" 
+%}
+
+{% include experience.html 
+    organization="Harvard Department of Statistics, Cambridge, MA" 
+    date="Aug 2023 - May 2024" 
+    role="Teaching Fellow" 
+%}
+
+{% include experience.html 
+    organization="Harvard Crimson Summer Academy, Cambridge, MA" 
+    date="May 2023 – Aug 2023" 
+    role="English Teaching Assistant" 
+%}
 
 <hr>
 
 <h3>Other Experience and (Non-Research) Interests</h3>
 
-<p>I am a Guest Services Volunteer and Web manager at the Houston Museum of African American Culture (HMAAC), which opened in 2010. I am also a member of Harvard Club of Houston School Outreach Program, where I travel to local high schools to discuss college admissions and affordability.</p>
+<p>I volunteer at the Houston Museum of African American Culture (HMAAC) and for the Harvard Club of Houston School Outreach Program, where I travel to local high schools to discuss college admissions and affordability. I am also an Eagle Scout and member of Alpha Phi Alpha Fraternity, Inc.</p>
 
-<p>While at Harvard, I was General Manger of Harvard Radio Broadcasting, the largest student-run commercial radio station in the Northeastern United States. I have a deep passion for music and the arts and was also President of Harvard Black Community and Student Theater and a member of the Signet Society. I love Stevie Wonder, Parliament Funkadelic, and D'Angelo and they have, in part, inspired me to create Black futures as expansive and imaginative as their music. I also like to take photos and ride my bicyle along the nearest body of water.<p>
+<p>While at Harvard, I was General Manger of <a href="https://whrb.org">Harvard Radio Broadcasting</a>, the largest student-run commercial radio station in the Northeastern United States. I have a deep passion for music and the arts and while at Harvard served as President of Harvard Black Community and Student Theater and as a member of the Signet Society. I love Stevie Wonder, Parliament Funkadelic, and D'Angelo. In my work, I endeavor to create Black futures as expansive and imaginative as their music. I also like to take photos and go on long distance bike rides.<p>
